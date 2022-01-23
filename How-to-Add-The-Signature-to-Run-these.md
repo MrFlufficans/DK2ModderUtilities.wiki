@@ -8,7 +8,7 @@ The shortest way to explain this is with a Video which I have linked [Here](http
 3. Hit Install Certificate, This is where it gets spicy.
 ***
 ![](https://raw.githubusercontent.com/MrFlufficans/DK2ModderUtilities/master/WikiPictures/Signature/Second%20Half.png)
-
+If the Image is too hard to right click and open in a New tab
 4. Go Ahead and just Hit Next button.
 5. Here you have to chose specifically "Browse".
 6. You must choose "Trusted Root Certification Authorities".
