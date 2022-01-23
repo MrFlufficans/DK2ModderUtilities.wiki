@@ -9,7 +9,7 @@ The shortest way to explain this is with a Video which I have linked [Here](http
 ***
 ![](https://raw.githubusercontent.com/MrFlufficans/DK2ModderUtilities/master/WikiPictures/Signature/Second%20Half.png)
 
-If the Image is too hard to right click and open in a New tab.
+If the Image is too hard to read, right click and open in a New tab.
 
 4. Go Ahead and just Hit Next button.
 5. Here you have to chose specifically "Browse".
